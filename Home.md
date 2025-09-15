@@ -12,7 +12,7 @@ In the core folder there are three files:
 2. `bt_module.py` - a representation of a module in the system
 3. `bt_graph.py` - the whole file tree, where modules are found*, and then their dependencies
 
-*NOTE: Only folders with a file called `__init.py__` are counted as a module.
+*NOTE: Only folders with a file called `__init.py__` are counted as a module. Additionally, a root module (also with an init file) is necessary. Sibling folders only do not work.
 
 
 ## `git_integration` folder
